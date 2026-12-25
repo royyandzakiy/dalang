@@ -1,0 +1,5 @@
+find_package(fmt CONFIG REQUIRED)
+find_package(ftxui CONFIG REQUIRED)
+find_package(CLI11 CONFIG REQUIRED)
+find_package(tomlplusplus CONFIG REQUIRED)
+find_package(reproc++ CONFIG REQUIRED)
